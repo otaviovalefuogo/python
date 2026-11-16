@@ -56,3 +56,8 @@ def gerar_dados_ficticios(num_registros=600):
         })
     print("Geração de dados concluída.\n")
     return pandas.DataFrame(dados_vendas)
+
+df_vendas=gerar_dados_ficticios(500)
+
+# print(df_vendas.head())
+# print(df_vendas.info())
